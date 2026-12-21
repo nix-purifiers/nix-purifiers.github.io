@@ -9,6 +9,6 @@ in {
   compatibility = (record.compatibility or {}) // { testedPoints = points; };
   facts = lib.genAttrs (builtins.attrNames definitions) (_: {
     state = "unknown";
-    reason = "This capability is not established by the reviewed integration record.";
+    reason = "Not recorded.";
   }) // record.facts;
 }

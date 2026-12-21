@@ -4,6 +4,12 @@ let
 in {
   imports = [ ../../model/projects/ant-purifier.nix ../profiles/locked-wrapper.nix ];
   summary = "Locked, Nix-resolved dependencies for Ant and Apache Ivy.";
+  values.quickstart = ''
+    nix shell 'github:nix-purifiers/ant-purifier'
+    ant-purifier lock
+    ant-purifier prefetch
+    ant test
+  '';
   sections = {
     quickstart.blocks.commands.extra-explanation = ''
       The project needs an Ivy resolution target. The default is `resolve`;

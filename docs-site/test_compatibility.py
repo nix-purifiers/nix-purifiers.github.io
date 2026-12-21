@@ -345,7 +345,7 @@ class CompatibilityTests(unittest.TestCase):
         self.assertIn('source/class-tree archive, not native artifact publication fidelity', notes)
         self.assertIn('compiled Main.class bytes match the independent native control', notes)
         self.assertIn('not a JUnit task', notes)
-        self.assertIn('Arbitrary custom-task introspection is not established', notes)
+        self.assertIn('Arbitrary custom-task introspection is not covered', notes)
 
     def test_every_overview_and_guide_has_the_same_forced_section(self):
         root = Path(__file__).resolve().parent

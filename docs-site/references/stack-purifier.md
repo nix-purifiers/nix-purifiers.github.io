@@ -17,7 +17,7 @@ stack repl
 
 Commit `stack.yaml.lock` and `stack-purifier.lock.json`; ignore
 `.stack-purifier/` and `.stack-work/`. The shell supplies Stack and GHC.
-You can install the wrapper through your usual Nix configuration.
+Install the wrapper through your usual Nix configuration.
 
 Without a companion lock, `stack` warns on standard error and runs ordinary,
 impure Stack with its normal configuration. Invalid or stale locks fail

@@ -29,7 +29,7 @@ prepared environment is read-only; update dependencies through the lock.
 Sandboxed builds of the whole project are an optional
 [next step](#building-the-project-with-nix).
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

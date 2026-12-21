@@ -41,7 +41,7 @@ class CatalogTests(unittest.TestCase):
                              '/projects/ant-purifier/features.html')
             matrix = (output / 'projects/ant-purifier/features.md').read_text()
             self.assertIn('ivy.lock.xml, ant-purifier.lock.json', matrix)
-            self.assertIn('Unknown:', matrix)
+            self.assertIn('| Unknown |', matrix)
             self.assertNotIn('| Sources |', matrix)
             self.assertNotIn('README.md#', matrix)
             self.assertIn('LSP diagnostics</span> | Supported', matrix)
@@ -99,7 +99,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn('Outgoing formats: Native shared libraries, Resource bundles.', text)
                 self.assertIn('resourceDependencies', text)
                 self.assertIn('projections.python-ffi', text)
-                self.assertIn('No generic typed incoming C/C++ library projection adapter', text)
+                self.assertIn('No generic C/C++ library projection adapter', text)
                 if name == 'cmake-purifier':
                     self.assertIn('legacy-external-v1 is acquisition-only', text)
         sbt, _ = render(self.documentation['catalog']['sbt-purifier'],

@@ -35,7 +35,7 @@ download record; a separate purifier lock is needed for the cases described
 below. With no usable lockfile, the wrapper warns on standard error and
 runs the ordinary tool with impure resolution.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop
@@ -241,7 +241,7 @@ both Linux architectures; execution evidence is recorded per system.
 
 `legacy-node-addon` additionally builds an N-API addon using Node 12 headers,
 runs it on Node 12, and installs its outgoing artifact in an ordinary offline
-npm 6 consumer. This does not establish old node-gyp or V8 C++ API compatibility.
+npm 6 consumer. Old node-gyp and V8 C++ API compatibility are not covered.
 `tests/legacy-native.py` checks Node 12 lock/prefetch/offline install and
 workspace build/test without changing project source files.
 

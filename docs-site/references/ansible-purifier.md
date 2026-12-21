@@ -31,7 +31,7 @@ ambient Python packages, user collection directories and a project's downloaded
 present, is a selection input. Target hosts and playbook tasks retain networking.
 
 Without a lockfile, the wrappers print a warning and run ordinary, impure Ansible.
-You can install the wrappers using your usual installation method; the quickstart
+Install the wrappers with your usual Nix configuration; the quickstart
 uses a temporary `nix shell`.
 
 ```sh

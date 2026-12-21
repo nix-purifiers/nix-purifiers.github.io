@@ -45,7 +45,7 @@ and runs the ordinary tool with impure resolution.
 You can keep the usual command spelling with `alias pnpm=pnpm-purifier`
 in your shell configuration.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

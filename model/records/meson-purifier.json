@@ -78,7 +78,7 @@
       "state": "known",
       "value": [
         "Resource bundle composition only, enabled through explicit resourceRoots and resourceDependencies; requires digest-checked purifier-resources-v1 catalogs.",
-        "No generic typed incoming C/C++ library projection adapter is established by this interface."
+        "No generic C/C++ library projection adapter."
       ],
       "sources": [
         "https://github.com/nix-purifiers/meson-purifier/blob/20827109606eaafeaf14f2494062af8899d6967f/nix/lib/build-meson-project.nix",
@@ -129,9 +129,9 @@
     "projection_outgoing_limits": {
       "state": "known",
       "value": [
-        "Native exports require installed unambiguous shared-library targets; static libraries and runtime plugins are not inferred.",
+        "Native exports require installed shared-library targets; static libraries and runtime plugins are excluded.",
         "Resource exports require explicit resourceRoots; resourceDependencies require the typed purifier-resources-v1 catalog with digest-checked files.",
-        "Resource schema metadata is explicitly supplied; it does not imply arbitrary schema compilation or native dependency injection."
+        "Resource schema metadata is explicit; schema compilation and native dependency injection are separate."
       ],
       "sources": [
         "https://github.com/nix-purifiers/meson-purifier/blob/20827109606eaafeaf14f2494062af8899d6967f/nix/lib/build-meson-project.nix",
@@ -185,7 +185,7 @@
     },
     "stale_lock": {
       "state": "unknown",
-      "reason": "Wrap changes and invalid locks fail with a repair command, but edits only to meson.build leave interactive dependency downloads usable and the builder warns about recorded outputs. The general stale-lock enum cannot express both paths."
+      "reason": "Wrap changes and invalid locks fail with a repair command, but edits only to meson.build leave interactive dependency downloads usable and the builder warns about recorded outputs. The two paths behave differently; one general stale-lock value does not cover both."
     },
     "offline_scope": {
       "state": "known",
@@ -210,7 +210,7 @@
     },
     "relock": {
       "state": "unknown",
-      "reason": "Archive hashes and fixed VCS revisions are retained, but floating VCS branches are resolved again. The current preserves-pins/re-resolves enum cannot express that mixed behavior without losing scope."
+      "reason": "Archive hashes and fixed VCS revisions are retained, but floating VCS branches are resolved again. The behavior is mixed; one preserves-pins/re-resolves value does not capture both."
     },
     "platform_notes": {
       "state": "known",
@@ -226,23 +226,23 @@
     },
     "editor_completion": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish LSP completion. No protocol-level result for this capability is asserted in this bounded backfill."
+      "reason": "Not tested."
     },
     "editor_diagnostics": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish LSP diagnostics. No protocol-level result for this capability is asserted in this bounded backfill."
+      "reason": "Not tested."
     },
     "editor_navigation": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish LSP definition lookup. No protocol-level result for this capability is asserted in this bounded backfill."
+      "reason": "Not tested."
     },
     "editor_dependency_sources": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish LSP dependency-source retrieval. No protocol-level result for this capability is asserted in this bounded backfill."
+      "reason": "Not tested."
     },
     "credentials": {
       "state": "unknown",
-      "reason": "This bounded record does not establish credential propagation through both native capture and Nix prefetch for private dependency sources; builder fetcher overrides are not evidence of default transport authentication."
+      "reason": "Private-source credentials are not tested."
     },
     "native_plugin_coordinate": {
       "state": "not-applicable",

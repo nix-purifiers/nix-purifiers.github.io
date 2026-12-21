@@ -5,6 +5,9 @@
     "language_tooling_setup": "[clojure-lsp](https://clojure-lsp.io) computes the classpath with\n`clojure -Spath`, so it reads the locked downloads when the editor's\nenvironment has `.clojure-cli-purifier/bin` first on `PATH`, such as\nthrough direnv. In a project with a `bb.edn`, clojure-lsp asks babashka for\nthe classpath, and `.lsp/config.edn` points it at `deps.edn`:\n\n```clojure\n{:project-specs [{:project-path \"deps.edn\"\n                  :classpath-cmd [\"clojure\" \"-A:test\" \"-Spath\"]}]}\n```\n\nclojure-lsp analyzes the jars on the classpath, which hold the Clojure\nsources, and needs no other download."
   },
   "sections": {
-    "editor": {}
+    "editor": {},
+    "integration": {
+      "template": "wrapper"
+    }
   }
 }

@@ -42,7 +42,7 @@ commands that change dependency resolution.
 The initial adapter supports HTTPS distribution archives. Git and local path
 dependencies fail during capture rather than falling back to impure resolution.
 Native libraries needed by modules must be provided explicitly to the Nix
-builder; they are not inferred from the host.
+builder; the host is not a source for them.
 
 For an external lockfile:
 

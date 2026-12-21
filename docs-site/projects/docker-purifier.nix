@@ -4,6 +4,13 @@ let
 in {
   imports = [ ../../model/projects/docker-purifier.nix ../profiles/locked-wrapper.nix ];
   summary = "Locked, Nix-resolved base images for Docker builds.";
+  values.quickstart = ''
+    nix shell 'github:nix-purifiers/docker-purifier'
+    docker-purifier lock
+    docker-purifier prefetch
+    docker build -t my-app .
+    docker run --rm my-app
+  '';
   sections = {
     quickstart.blocks.commands.extra-explanation = ''
       Pass `-t my-app` to the build if you want to run it with `docker run --rm my-app`.

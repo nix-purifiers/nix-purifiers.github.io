@@ -41,7 +41,7 @@ def feature_matrix(page, contract):
             behavior = ('Supported' if value else 'Not supported') if isinstance(value, bool) else (
                 ', '.join(value) if isinstance(value, list) else definition.get('valueLabels', {}).get(value, value))
         else:
-            behavior = ('Unknown' if fact['state'] == 'unknown' else 'Not applicable') + ': ' + fact['reason']
+            behavior = 'Unknown' if fact['state'] == 'unknown' else 'Not applicable'
         label = definition.get('label', key.replace('_', ' ').capitalize())
         description = definition.get('description', '')
         lines.append(f'| <span title="{escape(description, quote=True)}">{cell(label)}</span> | '
@@ -130,6 +130,9 @@ def render(page, contract):
             return 'supported' if value else 'not supported'
         if isinstance(value, list) and lists:
             return fact_list(value)
+        if isinstance(value, list) and value and all(
+                (item[:1].isupper() or item.endswith('.')) and len(item) > 25 for item in value):
+            return '. '.join(item.rstrip('.') for item in value)
         return ', '.join(value) if isinstance(value, list) else definitions[key].get('valueLabels', {}).get(value, value)
 
     def command(match):

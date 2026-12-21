@@ -23,7 +23,7 @@ herdr
 
 Commit `herdr-purifier.toml`, `herdr-plugins.lock.json` and
 `herdr-purifier.lock.json`. Ignore `.herdr-purifier/`.
-You can install the wrapper through your usual Nix configuration.
+Install the wrapper through your usual Nix configuration.
 
 Locked projects use their own native Herdr sessions, so an existing
 ordinary server cannot supply a different set of plugins. Named sessions

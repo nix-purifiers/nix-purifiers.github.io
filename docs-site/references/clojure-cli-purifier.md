@@ -38,7 +38,7 @@ uses the nearest project's lock and prepares its cache when needed. Without
 a purifier lock, it warns on standard error and runs ordinary, impure Clojure.
 `prefetch` also supplies a project-local wrapper for shells and editors.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

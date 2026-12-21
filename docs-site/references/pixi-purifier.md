@@ -18,7 +18,7 @@ and `pixi-purifier.lock.json`. Prefetch creates the locked environments
 with Nix and connects them to Pixi's normal `.pixi/envs` directory. Tasks
 run in your working tree. `pixi shell` activates the environment too.
 
-The wrapper can be installed through your usual Nix configuration. With no
+Install the wrapper through your usual Nix configuration. With no
 purifier lock, it warns and runs ordinary, impure Pixi. Invalid or stale
 locks fail with a repair command.
 

@@ -32,7 +32,7 @@ download record; a separate purifier lock is needed for the cases described
 below. With no usable lockfile, the wrapper warns on standard error and
 runs the ordinary tool with impure resolution.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

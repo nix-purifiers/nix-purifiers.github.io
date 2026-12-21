@@ -30,7 +30,7 @@ The required wrapper is `julia-purifier julia`; pass your usual tool
 arguments after it. With no purifier lockfile, it warns on standard error
 and runs the ordinary tool with impure resolution.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

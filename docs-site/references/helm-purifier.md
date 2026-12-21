@@ -39,7 +39,7 @@ helm template development .
 Helm 4 requires `--verify=false` for Git-source plugins; artifact signature
 verification is unavailable for that plugin format.
 The plugin uses its installed source and pinned Nix inputs. Nix must be
-available. No separate Helm package registry is required to install it.
+available. A separate Helm package registry is not needed to install it.
 
 ## Development loop
 

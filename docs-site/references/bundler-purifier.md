@@ -27,7 +27,7 @@ purifier lockfile it warns and runs ordinary, impure Bundler.
 already configured. Add that directory to `.gitignore`. `bundle exec`
 uses this project’s bundle; no RVM gemset is required.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop
@@ -195,8 +195,7 @@ The Ruby 2.5 native input check also binds an unreachable ordinary source to
 a Nix-provided graph, installs it offline and executes the compiled extension.
 Additional earlier and preview SDK combinations are exercised by the native
 integration checks in `tests/default.nix` and CI. Support is recorded as exact
-tested points and operations; it does not establish an intervening version
-interval.
+tested points and operations; no intervening version interval is covered.
 
 ### Pre-lockfile Bundler SDKs
 

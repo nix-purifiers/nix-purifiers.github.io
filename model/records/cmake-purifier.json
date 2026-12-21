@@ -82,7 +82,7 @@
       "state": "known",
       "value": [
         "Resource bundle composition only, enabled through explicit resourceRoots and resourceDependencies; requires digest-checked purifier-resources-v1 catalogs.",
-        "No generic typed incoming C/C++ library projection adapter is established by this interface.",
+        "No generic C/C++ library projection adapter.",
         "Unavailable in legacy-external-v1."
       ],
       "sources": [
@@ -131,10 +131,10 @@
     "projection_outgoing_limits": {
       "state": "known",
       "value": [
-        "Native exports require installed unambiguous shared-library targets; static libraries and runtime plugins are not inferred.",
+        "Native exports require installed shared-library targets; static libraries and runtime plugins are excluded.",
         "Resource exports require explicit resourceRoots; resourceDependencies require the typed purifier-resources-v1 catalog with digest-checked files.",
-        "Resource schema metadata is explicitly supplied; it does not imply arbitrary schema compilation or native dependency injection.",
-        "Only modern-v1 exports these projections. legacy-external-v1 is acquisition-only and explicitly rejects native metadata/projections/resource options."
+        "Resource schema metadata is explicit; schema compilation and native dependency injection are separate.",
+        "Only modern-v1 exports these projections. legacy-external-v1 is acquisition-only and rejects native metadata, projection and resource options."
       ],
       "sources": [
         "https://github.com/nix-purifiers/cmake-purifier/blob/31384b9817a67045040ddced0b30fd08a5b23e87/nix/lib/build-cmake-project.nix",
@@ -202,7 +202,7 @@
       "value": [
         "The lock lists project downloads; compilers, CMake and clangd must be supplied by the selected toolchain.",
         "file(DOWNLOAD) and URL ExternalProject downloads require the cmake-purifier replay proxy, not only the initial cache.",
-        "The lock run does not execute project tests, so downloads first performed by tests are not captured."
+        "The lock run runs no project tests; downloads first performed by tests are not captured."
       ],
       "sources": [
         "https://github.com/nix-purifiers/cmake-purifier/blob/b7e2ec857d6114933ab44116b2624ea194ea8801/README.md#L190",
@@ -227,23 +227,23 @@
     },
     "editor_completion": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish protocol-level completion. No new language-server result is asserted by this bounded source-only backfill."
+      "reason": "Not tested."
     },
     "editor_diagnostics": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish protocol-level diagnostics. No new language-server result is asserted by this bounded source-only backfill."
+      "reason": "Not tested."
     },
     "editor_navigation": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish protocol-level definition lookup. No new language-server result is asserted by this bounded source-only backfill."
+      "reason": "Not tested."
     },
     "editor_dependency_sources": {
       "state": "unknown",
-      "reason": "The existing editor/toolchain setup does not by itself establish protocol-level dependency-source retrieval. No new language-server result is asserted by this bounded source-only backfill."
+      "reason": "Not tested."
     },
     "credentials": {
       "state": "unknown",
-      "reason": "This bounded record does not establish credential propagation through both native capture and Nix prefetch for private sources; user configuration and builder fetcher overrides are separate from verified default transport authentication."
+      "reason": "Private-source credentials are not tested."
     },
     "native_plugin_coordinate": {
       "state": "not-applicable",

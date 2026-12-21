@@ -16,7 +16,7 @@ gleam test
 
 The shell supplies a Gleam wrapper, Erlang and Node.js. Start your editor
 from this shell to use the same dependencies with `gleam lsp`.
-You can install the wrapper through your usual Nix configuration.
+Install the wrapper through your usual Nix configuration.
 
 Commit `manifest.toml` and `gleam-purifier.lock.json`; ignore
 `.gleam-purifier/` and the native `build/` directory. The wrapper uses a
