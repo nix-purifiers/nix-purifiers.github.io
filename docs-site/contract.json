@@ -138,7 +138,21 @@
         "wrapper": [
           {
             "id": "main",
-            "text": "The development environment supplies a wrapper that runs the build tool with the locked dependencies. Without an applicable purifier lock, it warns and lets the tool use its usual dependency resolution. A stale or invalid lock fails with a repair command."
+            "text": "The development environment supplies a wrapper that runs the build tool with the locked dependencies."
+          },
+          {
+            "id": "fallback",
+            "text": "Without an applicable purifier lock, the supplied wrapper warns and runs the tool with its usual dependency resolution.",
+            "when": {
+              "missing_lock": "warn-and-native"
+            }
+          },
+          {
+            "id": "stale",
+            "text": "A stale or invalid lock fails with a repair command.",
+            "when": {
+              "stale_lock": "fail-with-repair"
+            }
           },
           {
             "id": "required-wrapper",
@@ -213,9 +227,7 @@
           "integration": [
             "wrapper",
             "wrapper-and-plugin"
-          ],
-          "missing_lock": "warn-and-native",
-          "stale_lock": "fail-with-repair"
+          ]
         }
       }
     },
@@ -405,7 +417,7 @@
             "when": {
               "projection_incoming": "unsupported"
             },
-            "text": "Incoming: this integration does not consume project projections."
+            "text": "Incoming: none."
           },
           {
             "id": "incoming-formats",
@@ -423,6 +435,12 @@
           },
           {
             "id": "incoming-limits",
+            "when": {
+              "projection_incoming": [
+                "supported",
+                "conditional"
+              ]
+            },
             "whenKnown": [
               "projection_incoming_limits"
             ],
@@ -447,7 +465,7 @@
             "when": {
               "projection_outgoing": "unsupported"
             },
-            "text": "Outgoing: this integration does not export project projections."
+            "text": "Outgoing: none."
           },
           {
             "id": "outgoing-formats",
@@ -465,6 +483,12 @@
           },
           {
             "id": "outgoing-limits",
+            "when": {
+              "projection_outgoing": [
+                "supported",
+                "conditional"
+              ]
+            },
             "whenKnown": [
               "projection_outgoing_limits"
             ],

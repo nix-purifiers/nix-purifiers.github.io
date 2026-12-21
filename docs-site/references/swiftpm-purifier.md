@@ -29,7 +29,7 @@ The shell provides the `swift` wrapper. Use it for the locked
 development workflow. With no purifier lockfile, it warns on standard
 error and runs the ordinary tool with impure resolution.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

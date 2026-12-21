@@ -18,7 +18,7 @@ locked archives with Nix and generates the native `.dart_tool` package
 configuration. The shell supplies a Dart wrapper that activates the
 project's locked cache for normal run, analyze, compile and editor commands.
 
-You can install the wrapper through your usual Nix configuration. Without
+Install the wrapper through your usual Nix configuration. Without
 a purifier lock it warns and runs ordinary, impure Dart. Invalid or stale
 locks fail with a repair command.
 

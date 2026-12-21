@@ -113,10 +113,11 @@ def detailed_guide(repository, text, page, plan=None):
             # The overview owns the initial command sequence. Remove it here
             # only when it is exactly the same; retain distinct setup examples.
             if identifier == 'setup' and page.get('values', {}).get('quickstart'):
-                match = re.search(r'(?m)^```[^\n]*\n(.*?)^```\s*$', body, re.DOTALL)
-                if match and match[1].strip() == page['values']['quickstart'].strip():
-                    body = body[:match.start()] + contract['quickstartPointer'] + '\n\n' + body[match.end():].lstrip()
-                    body = re.sub(r'^From the project root:\s*', '', body)
+                for match in re.finditer(r'(?m)^```[^\n]*\n(.*?)^```\s*$', body, re.DOTALL):
+                    if match[1].strip() == page['values']['quickstart'].strip():
+                        body = body[:match.start()] + contract['quickstartPointer'] + '\n\n' + body[match.end():].lstrip()
+                        body = re.sub(r'^From the project root:\s*', '', body)
+                        break
             blocks.append((display, body, True, alias))
         for fact_name in decision.get('facts', []):
             fact = page['facts'][fact_name]

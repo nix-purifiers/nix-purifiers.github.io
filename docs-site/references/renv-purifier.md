@@ -28,7 +28,7 @@ library. Continue with your usual R commands.
 Sandboxed builds of the whole project are an optional
 [next step](#building-the-project-with-nix).
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

@@ -18,7 +18,7 @@ conan build . --output-folder build
 consumer, use your usual build-system commands after installation.
 Conan generates its normal build/run environment scripts and CMake
 integration. The shell supplies Conan, the compiler, CMake and clangd.
-You can install the wrapper through your usual Nix configuration.
+Install the wrapper through your usual Nix configuration.
 
 Commit `conan.lock` and `conan-purifier.lock.json`; ignore
 `.conan-purifier/`, `build/` and generated `CMakeUserPresets.json`.

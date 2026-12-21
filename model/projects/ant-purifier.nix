@@ -50,7 +50,7 @@ in {
     stale_lock = known "fail-with-repair";
     platforms = known [ "x86_64-linux" "aarch64-linux" ];
     dependency_sources = known [ "HTTP(S)" ];
-    credentials = { state = "unknown"; reason = "README describes fetcher overrides for private mirrors, but does not establish CLI authentication support."; };
+    credentials = { state = "unknown"; reason = "README describes fetcher overrides for private mirrors; CLI authentication is not covered."; };
     offline_scope = known "locked-dependencies";
     offline_limits = known [ "Arbitrary downloads performed by other Ant tasks" ];
     nix_builder = known "pkgs.ant-purifier.buildAntProject";

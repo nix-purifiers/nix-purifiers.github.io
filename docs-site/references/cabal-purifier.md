@@ -31,7 +31,7 @@ purifier lock, the wrapper uses Nix-resolved dependencies. Without one, it
 warns on standard error and runs ordinary, impure Cabal, including outside a
 project. `prefetch` also supplies a project-local wrapper and preserves your existing runtime.
 
-For persistent use, add these packages through your usual Nix configuration.
+Install these packages through your usual Nix configuration.
 
 
 ## Development loop

@@ -463,7 +463,7 @@
     "ant-purifier": {
       "limitations": [
         {
-          "text": "The default modern-v1 plugin is compiled with --release 11 (Java 11 bytecode/API target); the JVM loading it must support that class format. This target does not establish a Java 11 lifecycle point. The opt-in legacy-basic-v1 profile uses a separate Java 6-targeted collector; executed combinations are recorded separately.",
+          "text": "The default modern-v1 plugin is compiled with --release 11 (Java 11 bytecode/API target); the JVM loading it must support that class format. This target covers bytecode compatibility, not a Java 11 lifecycle point. The opt-in legacy-basic-v1 profile uses a separate Java 6-targeted collector; executed combinations are recorded separately.",
           "sourceRevision": "4db074129b0dd2ac49fae0988804e1a327a48cfa",
           "evidence": [
             "https://github.com/nix-purifiers/ant-purifier/blob/4db074129b0dd2ac49fae0988804e1a327a48cfa/nix/plugin.nix",
@@ -482,7 +482,7 @@
           ]
         },
         {
-          "text": "The legacy profile exposes dependencies and a source/class tree. Its archive is not native artifact publication fidelity. Packaging/publication tasks, task containers, nested Ant, Javadoc/JUnit tasks, project composition and projections are unsupported. Arbitrary custom-task introspection, additional versions, ARM support and version ranges are not established.",
+          "text": "The legacy profile exposes dependencies and a source/class tree. Its archive is not native artifact publication fidelity. Packaging/publication tasks, task containers, nested Ant, Javadoc/JUnit tasks, project composition and projections are unsupported. Arbitrary custom-task introspection, additional versions, ARM support and version ranges are not covered.",
           "sourceRevision": "4db074129b0dd2ac49fae0988804e1a327a48cfa",
           "evidence": [
             "https://github.com/nix-purifiers/ant-purifier/blob/4db074129b0dd2ac49fae0988804e1a327a48cfa/nix/legacy-basic/build-project.nix",
@@ -776,7 +776,7 @@
       ],
       "limitations": [
         {
-          "text": "Pre-lockfile capture still requires an immutable, attested SDK. Support for an installed caller Ruby in modern Gemfile.lock workflows does not establish mutable-host adoption for legacy native-environment capture.",
+          "text": "Pre-lockfile capture still requires an immutable, attested SDK. Support for an installed caller Ruby in modern Gemfile.lock workflows does not cover mutable-host adoption for legacy native-environment capture.",
           "sourceRevision": "6d5b4768f23faf468882aabad9db5dc7c31719b5",
           "evidence": [
             "https://github.com/nix-purifiers/bundler-purifier/blob/6d5b4768f23faf468882aabad9db5dc7c31719b5/pkgs/cli/tools/native_environment_frontend.rb",

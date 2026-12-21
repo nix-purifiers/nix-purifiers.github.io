@@ -16,7 +16,7 @@ nimble test
 
 Prefetch prepares Nimble's normal `config.nims` and `nimble.paths`
 integration, including task dependencies. The shell supplies Nim, Nimble,
-the C/C++ compiler and nimlangserver. You can install the wrapper through
+the C/C++ compiler and nimlangserver. Install the wrapper through
 your usual Nix configuration.
 
 Commit `nimble.lock` and `nimble-purifier.lock.json`; ignore

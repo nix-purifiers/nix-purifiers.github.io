@@ -22,7 +22,7 @@ hashes, original metadata, and the project configuration used to resolve them.
 The shell provides an `ant` wrapper that selects the locked repository before
 running your targets. Without a lockfile it warns and runs ordinary Ant/Ivy.
 A stale or invalid lockfile fails with a request to run `ant-purifier lock`.
-The wrapper can also be installed through your usual Nix configuration.
+Install the wrapper through your usual Nix configuration.
 
 ```sh
 ant-purifier update commons-lang3

@@ -136,7 +136,7 @@ downloads cannot currently be replayed by the asset transport and fail during
 the sandboxed prefetch. Cross-compilation, custom triplets, legacy `CONTROL`
 recipes, and different host/target recipes for the same port are not supported
 yet. vcpkg has no suitable project autoload plugin for this integration, so
-there is no separate native plugin package to install.
+the package installs without a separate native plugin.
 
 ## Credits
 
